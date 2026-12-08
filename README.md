@@ -4,7 +4,7 @@
 
 Unity · C# · Multiplayer · Cross-platform Development
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinay_Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baddka/) [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vinay.inbox01@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://baddka.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinay_Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baddka/) [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vinay.inbox01@gmail.com)
 
 ## About me
 
@@ -17,6 +17,8 @@ I've worked on everything from small mobile puzzle games to multiplayer kart rac
 I'm open to remote full-time roles and freelance game development work.
 
 ## Selected commercial projects
+
+[**Explore my full portfolio — project case studies, gameplay videos and technical contributions ↗**](https://baddka.github.io/)
 
 | Game | My involvement |
 | :--- | :--- |
@@ -139,6 +141,5 @@ More self-contained technical samples will be added as they are ready for public
 
 If you're looking for a Unity developer for gameplay, multiplayer, platform integration or technical tooling, feel free to reach out.
 
-**[LinkedIn](https://www.linkedin.com/in/baddka/)** · **[Email](mailto:vinay.inbox01@gmail.com)**
+**[Portfolio](https://baddka.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/baddka/)** · **[Email](mailto:vinay.inbox01@gmail.com)**
 
-<!-- Add your portfolio website link here after deployment. -->
